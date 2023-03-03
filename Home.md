@@ -1,4 +1,4 @@
-# Welcome to the PyScan wiki!
+# Welcome to the PySpection wiki!
 ## How to create language file?
 ### 1. Create .json file
 ### 2. Write your language file using model:
